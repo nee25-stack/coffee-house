@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee House</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-left"> <!-- логотип -->
+        <img src="images/favicon.ico" alt="Логотип Coffee House" class="logo">
+    </div>
+
+    <div class="header-search"> <!-- строка для поиска -->
+        <input type="search" id="search-input" placeholder="Поиск кофе..." aria-label="Поиск кофе">
+    </div>
+
+    <div class="header-right">
+        <button id="orders-btn" class="orders-btn" aria-label="Открыть заказы">
+            <span class="orders-icon">☕</span>
+            <span class="orders-label">Заказы</span>
+        </button>
+        <span id="total-count" class="total-count">0</span>
+    </div>
+</header>
+
+<main class="main"> <!-- боковое меню -->
+    <aside class="sidebar" id="sidebar"> <!-- aside - семантический тег для бокового меню с типами кофе -->
+        <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Меню">☰</button>
+        <ul class="coffee-types" id="coffee-types">
+            <li><button class="type-btn active" data-type="all">Все</button></li>
+            <li><button class="type-btn" data-type="cappuccino">Cappuccino</button></li>
+            <li><button class="type-btn" data-type="latte">Latte</button></li>
+            <li><button class="type-btn" data-type="americano">Americano</button></li>
+            <li><button class="type-btn" data-type="espresso">Espresso</button></li>
+            <li><button class="type-btn" data-type="flat-white">Flat White</button></li>
+        </ul>
+    </aside>
+
+    <section class="content">
+        <div class="slider" id="slider">
+
+        </div>
+        <div class="coffee-grid" id="coffee-grid">
+
+        </div>
+    </section>
+</main>
+
+<div id="modal" class="modal hidden">
+    <div class="modal-content" id="modal-content"></div>
+</div>
+
+<aside id="orders-panel" class="orders-panel hidden">
+    <div class="orders-panel-header">
+        <h2>Заказы</h2>
+        <button id="close-orders" class="close-btn" aria-label="Закрыть">×</button>
+    </div>
+    <div class="orders-panel-body" id="orders-panel-body"></div>
+    <div class="orders-panel-footer">
+        <p>Итого: <span id="orders-total">0</span> ₽</p>
+    </div>
+</aside>
+
+<!-- Оверлей для слайд-панели -->
+<div id="overlay" class="overlay hidden"></div>
+
+<script src="code.js"></script>
+</body>
+</html>
