@@ -135,7 +135,7 @@ function renderProducts() {
 
     grid.innerHTML = filtered.map(renderCard).join("");
 }
-
+<!-- commit 4 -->
 function openModal(index) {
     const product = products.find(p => p.index === index);
     if (!product) return;
