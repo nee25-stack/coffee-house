@@ -145,10 +145,6 @@ body {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
-.card_product:hover {
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.346);
-}
-
 .card-img {
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -157,6 +153,10 @@ body {
     cursor: pointer;
 }
 
+<!-- commit 6 -->
+.card-img:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.346);
+}
 .card-body {
     display: flex;
     flex-direction: column;
